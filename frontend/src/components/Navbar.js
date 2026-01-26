@@ -10,7 +10,7 @@ const Navbar = ({ user, onLogout }) => {
         <div className="nav-brand">
           <Link to="/dashboard" className="brand-link">
             <div className="brand-logo"></div>
-            <span className="brand-text">ExpenseTracker</span>
+            <span className="brand-text">SplitEase</span>
           </Link>
         </div>
         
